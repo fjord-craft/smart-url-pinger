@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "smart-url-pinger"
+version = "0.1.4"
+description = "Lightweight Python CLI utility (b61263) for url pinger with clean stdout formatting."
+authors = [{ name = "fjord-craft" }]
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+dependencies = []
+
+[project.scripts]
+url-pinger = "url_pinger.cli:main"
