@@ -1,0 +1,12 @@
+# fjord-craft local ignores (b61263)
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+dist/
+build/
+*.egg-info/
+.venv/
+*.log
+.ruff_cache/
+coverage.xml
